@@ -1,5 +1,5 @@
 {
-    "version": "1.45.0",
+    "version": "1.46.0",
     "description": "Manage network switches from many vendors locally on Windows: discovery, ports, VLANs, topology, MAC search and config backups.",
     "homepage": "https://switchconfig.app/en/",
     "license": {
@@ -12,8 +12,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/247it/switchconfig-releases/releases/download/v1.45.0/SwitchConfigApp-Setup.exe",
-            "hash": "389c2a372d856d2beca99b1014231b12548beb8f96b86a1bc514500e3cdfd034"
+            "url": "https://github.com/247it/switchconfig-releases/releases/download/v1.46.0/SwitchConfigApp-Setup.exe",
+            "hash": "4df194244963821d29a3ad440e89f6c16fbae98ed618872c5ff5b268d2f3dc8c"
         }
     },
     "innosetup": true,
