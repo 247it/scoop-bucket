@@ -1,5 +1,5 @@
 {
-    "version": "1.16.1",
+    "version": "1.16.2",
     "description": "Monitors a UPS via SNMP or NUT and gracefully shuts down Hyper-V hosts and all their VMs during a power outage.",
     "homepage": "https://upsmonitor.de/en/",
     "license": {
@@ -13,8 +13,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/247it/upsmonitor-releases/releases/download/v1.16.1/UpsHyperVShutdown-Setup-1.16.1.exe#/setup.exe",
-            "hash": "8077e2d984a99854f0b0bceed3e4b4e327dbdc612afb688439a8ed4db5705b43"
+            "url": "https://github.com/247it/upsmonitor-releases/releases/download/v1.16.2/UpsHyperVShutdown-Setup-1.16.2.exe#/setup.exe",
+            "hash": "ffea0b526e9231cad8e6fb0b62d84808ba6d55f3eeac9101e41899febcb060ef"
         }
     },
     "installer": {
